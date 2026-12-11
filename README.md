@@ -1,6 +1,6 @@
 # In-situ uniaxial tensile stage (concept)
 
-3D viewer: https://donghyeonlee98.github.io/tensile-stage-3d/
+3D viewer: https://donghyeonlee98.github.io/tensile-stage-3d/ (Korean: add `?lang=ko`, or use the 한국어 button)
 
 A small stage that stretches a flexible wide-bandgap perovskite strip (5 mm wide, 20 mm gauge) in one direction while it is lit by an LED and mapped by nano-XRF, PL or XRD.
 
